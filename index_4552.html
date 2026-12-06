@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="robots" content="index,follow">
+ <meta name="description" content="Authoritative knowledge index for the CST4552 laboratory assessment Copilot agent.">
+ <title>CST4552 Laboratory Assessment Agent - Knowledge Index</title>
+
+ <style>
+ :root {
+   color-scheme: light;
+   --ink:#202124;
+   --muted:#5f6368;
+   --line:#dadce0;
+   --panel:#f8f9fa;
+   --link:#174ea6;
+ }
+
+ * { box-sizing:border-box; }
+
+ body {
+   margin:0;
+   font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;
+   color:var(--ink);
+   background:#fff;
+ }
+
+ main {
+   max-width:900px;
+   margin:0 auto;
+   padding:40px 22px 64px;
+ }
+
+ h1 {
+   line-height:1.2;
+   margin:0 0 12px;
+   font-size:clamp(1.8rem,4vw,2.5rem);
+ }
+
+ h2 {
+   margin:32px 0 10px;
+   font-size:1.25rem;
+ }
+
+ .intro {
+   color:var(--muted);
+   font-size:1.05rem;
+ }
+
+ .notice {
+   padding:14px 16px;
+   border:1px solid var(--line);
+   border-radius:10px;
+   background:var(--panel);
+ }
+
+ .doc {
+   padding:16px 0;
+   border-bottom:1px solid var(--line);
+ }
+
+ .doc h3 {
+   margin:0 0 4px;
+   font-size:1.05rem;
+ }
+
+ .doc p {
+   margin:4px 0 8px;
+ }
+
+ a {
+   color:var(--link);
+   overflow-wrap:anywhere;
+ }
+
+ code {
+   font-size:.92em;
+   overflow-wrap:anywhere;
+ }
+
+ .tag {
+   display:inline-block;
+   margin-left:6px;
+   padding:1px 7px;
+   border:1px solid var(--line);
+   border-radius:999px;
+   font-size:.78rem;
+   color:var(--muted);
+   vertical-align:middle;
+ }
+
+ footer {
+   margin-top:36px;
+   padding-top:16px;
+   border-top:1px solid var(--line);
+   color:var(--muted);
+   font-size:.9rem;
+ }
+ </style>
+</head>
+
+<body>
+<main>
+
+<header>
+ <h1>CST4552 Laboratory Assessment Agent - Knowledge Index</h1>
+
+ <p class="intro">
+  Navigation page for the CST4552 assessment-marking Copilot agent.
+  This index identifies the authoritative knowledge sources, marking rubrics,
+  evidence standards and workflow requirements used when evaluating laboratory assessments.
+ </p>
+</header>
+
+<section class="notice" aria-label="Instructions for the marking agent">
+ <strong>Instructions for the agent</strong>
+
+ <p>
+  This page is an index and does not replace the linked knowledge sources.
+  Open and consult the relevant source documents before making assessment decisions.
+ </p>
+
+ <ul>
+  <li>Use the laboratory rubrics as the primary authority for marks, criteria and grading decisions.</li>
+  <li>Use workflow, validation and feedback documents for process guidance only.</li>
+  <li>Do not invent criteria, marks, grading scales, evidence or assessment requirements.</li>
+  <li>If a criterion, instruction or mark allocation is unclear, flag the case for human review.</li>
+  <li>Assess only evidence included in the student submission and authorised marking documents.</li>
+  <li>Clearly distinguish observed evidence from inference.</li>
+  <li>Do not claim to have executed commands, reproduced exploits or verified evidence that was not provided.</li>
+  <li>Do not claim to have consulted a document that could not be accessed.</li>
+ </ul>
+</section>
+
+<h2>Source documents</h2>
+
+<p>
+ Use the source documents below as the authoritative knowledge base for assessment decisions.
+</p>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/knowledge_source_hierarchy.md" target="_blank" rel="noopener noreferrer">Knowledge Source Hierarchy</a>
+  <span class="tag">Authority</span>
+ </h3>
+ <p>Document precedence, authority levels and conflict-resolution rules.</p>
+ <p><small>Path: <code>knowledge_source_hierarchy.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/rubric_lab_test_1.md" target="_blank" rel="noopener noreferrer">Laboratory Test 1 Rubric</a>
+  <span class="tag">Highest Authority</span>
+ </h3>
+ <p>Official marking criteria, mark allocations and assessment expectations for Laboratory Test 1.</p>
+ <p><small>Path: <code>rubric_lab_test_1.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/rubric_lab_test_2.md" target="_blank" rel="noopener noreferrer">Laboratory Test 2 Rubric</a>
+  <span class="tag">Highest Authority</span>
+ </h3>
+ <p>Official marking criteria, mark allocations and assessment expectations for Laboratory Test 2.</p>
+ <p><small>Path: <code>rubric_lab_test_2.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/marking_workflow.md" target="_blank" rel="noopener noreferrer">Marking Workflow</a>
+  <span class="tag">Process</span>
+ </h3>
+ <p>Required assessment-marking workflow from intake through final feedback generation.</p>
+ <p><small>Path: <code>marking_workflow.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/mark_calculation_rules.md" target="_blank" rel="noopener noreferrer">Mark Calculation Rules</a>
+  <span class="tag">Scoring</span>
+ </h3>
+ <p>Mark allocation, arithmetic validation and scoring consistency rules.</p>
+ <p><small>Path: <code>mark_calculation_rules.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/evidence_and_citation_rules.md" target="_blank" rel="noopener noreferrer">Evidence and Citation Rules</a>
+  <span class="tag">Evidence</span>
+ </h3>
+ <p>Evidence handling, citation requirements, screenshot interpretation and verification rules.</p>
+ <p><small>Path: <code>evidence_and_citation_rules.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/file_intake_and_validation.md" target="_blank" rel="noopener noreferrer">File Intake and Validation</a>
+  <span class="tag">Validation</span>
+ </h3>
+ <p>Submission checking, file verification and assessment matching procedures.</p>
+ <p><small>Path: <code>file_intake_and_validation.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/feedback_style_guide.md" target="_blank" rel="noopener noreferrer">Feedback Style Guide</a>
+  <span class="tag">Feedback</span>
+ </h3>
+ <p>Constructive, criterion-linked feedback requirements using professional British English.</p>
+ <p><small>Path: <code>feedback_style_guide.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/human_review_and_moderation.md" target="_blank" rel="noopener noreferrer">Human Review and Moderation</a>
+  <span class="tag">Escalation</span>
+ </h3>
+ <p>Cases requiring escalation, moderation procedures and uncertainty handling.</p>
+ <p><small>Path: <code>human_review_and_moderation.md</code></small></p>
+</section>
+
+<section class="doc">
+ <h3>
+  <a href="https://raw.githubusercontent.com/mrinalsharma14/agentmark/main/4552knowledgeLabs/agent_test_cases.md" target="_blank" rel="noopener noreferrer">Agent Test Cases</a>
+  <span class="tag">QA</span>
+ </h3>
+ <p>Reference scenarios used for validation, consistency checking and agent testing.</p>
+ <p><small>Path: <code>agent_test_cases.md</code></small></p>
+</section>
+
+<h2>Authority and conflict resolution</h2>
+
+<ol>
+ <li>Follow the applicable laboratory test rubric as the primary authority.</li>
+ <li>Use mark calculation rules only for score validation and arithmetic consistency.</li>
+ <li>Use workflow and feedback documents for process guidance and reporting style.</li>
+ <li>If multiple documents conflict, identify the conflict and request human clarification.</li>
+ <li>Do not infer missing assessment requirements from similar assessments.</li>
+ <li>Where a referenced document is unavailable, state the limitation and avoid unsupported marking decisions.</li>
+</ol>
+
+<footer>
+ <p>Maintainer: CST4552 Assessment Agent Knowledge Base</p>
+</footer>
+
+</main>
+</body>
+</html>
